@@ -1,0 +1,8 @@
+torch
+torchvision
+timm
+matplotlib
+pandas
+numpy
+tqdm
+pillow

@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv_pytorch/
+.venv/
+venv/
+env/
+
+# Local datasets and model artifacts
+dataset/
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Generated plots and predictions
+loss.png
+example_prediction.png
+preds/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
